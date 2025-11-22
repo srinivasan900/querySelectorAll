@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: blueviolet;
+        }
+        .container {
+             max-width: 1200px;
+             width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1 class="ok">one</h1>
+    <h1 class="ok">Two</h1>
+    <h1 class="ok">Three</h1>
+    <h1 class="ok">Four</h1>
+    <script>
+        var sri =document.querySelectorAll(".ok")
+        for(count=0;count<sri.length;count = count+1)
+    {
+        console.log(sri[count].textContent);
+        sri[count].style.backgroundColor = "red"; 
+        sri[count].style.color = "white";
+        sri[count].style.textAlign = "center";
+    }
+    </script>
+</body>
+</html>
